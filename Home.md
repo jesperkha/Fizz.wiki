@@ -8,7 +8,7 @@ Fizz is an interpreted programming language built with Go. The main use cases fo
 
 ## **Roadmap**
 
-This roadmap highlights progress for Fizz's development.
+This roadmap highlights progress for Fizz's development:
 
 - ✔️ Expression parsing
 - ✔️ Conditional statements
